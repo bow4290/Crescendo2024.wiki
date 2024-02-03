@@ -4,4 +4,4 @@ There should be only 4 starting positions for the robot. These starting position
 
 The labels should increase from AMP (Position 'A') to SOURCE (Position 'C'), as well as the position in front of the SPEAKER (Position 'S').
 
-![](https://postimg.cc/CZmFvpkf)
+![Start Position Label Map](https://i.postimg.cc/76yfZxLX/start-labels-field-2024.png)
