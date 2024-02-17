@@ -18,8 +18,8 @@
   - kraken 10
 
 - climbers motors
- - kraken 11
- - kraken 12
+  - kraken 11
+  - kraken 12
 
 - pivot motors
   - kraken 13
