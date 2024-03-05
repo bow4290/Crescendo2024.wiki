@@ -12,26 +12,26 @@
   - Kraken 7
 
 - Intake motor
-  - kraken 9
+  - Kraken 9
 
-- shooter motor 
-  - kraken 10
+- Shooter motor 
+  - Kraken 10
 
-- climbers motors
-  - kraken 11
-  - kraken 12
+- Climbers motors
+  - Kraken 11
+  - Kraken 12
 
-- pivot motors
-  - kraken 13
-  - kraken 14
+- Pivot motors
+  - Kraken 13
+  - Kraken 14
 
-- wrist motor
-  - kraken 15
+- Wrist motor
+  - Kraken 15
 
-- indexer motor
-  - kraken 16
+- Indexer motor
+  - Kraken 16
 
-- pigeon 
+- Pigeon 
   - 1
 
 - Cancoder for module
